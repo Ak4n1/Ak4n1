@@ -1,8 +1,9 @@
-## Hola, soy Ak4n1
+## Hola, soy Juan Encabo
 
-Estoy en la etapa final de  [**TUDAI**](https://exa.unicen.edu.ar/tudai/) (Tecnicatura Universitaria en Desarrollo de Aplicaciones Informáticas) en **UNICEN, Argentina**.  
+Estoy en la etapa final de [**TUDAI**](https://exa.unicen.edu.ar/tudai/) (Tecnicatura Universitaria en Desarrollo de Aplicaciones Informáticas) en **UNICEN, Argentina**.  
 Mi objetivo es convertirme en **desarrollador fullstack** y ganarme un lugar en una empresa donde pueda aportar valor con mis habilidades y proyectos.  
-Me gusta **aprender constantemente** y dedico mucho tiempo extra curricular a practicar y mejorar mis conocimientos.
+Me gusta **aprender constantemente** y dedico mucho tiempo extra curricular a practicar y mejorar mis conocimientos.  
+He desarrollado proyectos personales, incluyendo mi portafolio web ([ak4n1.site](https://ak4n1.site)), donde se pueden ver más detalles de mi trabajo.
 
 ---
 
@@ -20,10 +21,11 @@ Me gusta **aprender constantemente** y dedico mucho tiempo extra curricular a pr
 ---
 
 ### Proyectos
-- Servidor privado **Lineage 2 Terra** (gestión de ítems y personajes, automatización de procesos internos)  
-- Portafolio personal: [ak4n1.site](https://ak4n1.site)  
-- Proyecto de juego: [l2terra.online](https://l2terra.online)  
-- Sistemas propios de **turnos, preloaders y animaciones en Angular**
+- **L2 Game Server** basado en **L2JMobius**: mi servidor Terra extiende este proyecto inicial agregando nuevas funcionalidades y mejoras.  
+- **L2Terra Online**: desarrollo de la **API en Spring Boot** y la parte frontend en **Angular** ([l2terra.online](https://l2terra.online))  
+- **Sistema de turnos**: implementación de backend y frontend propio, basado en Angular  
+
+   En mi portafolio explico más a detalle cada proyecto.
 
 ---
 
